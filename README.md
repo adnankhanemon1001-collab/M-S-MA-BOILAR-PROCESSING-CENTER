@@ -1,2 +1,18 @@
-# M-S-MA-BOILAR-PROCESSING-CENTER
-com.example.pos/  ├── MainActivity.kt  ├── PrinterService.kt  ├── EscPosBuilder.kt  ├── model/Invoice.kt  └── utils/BluetoothManager.kt
+MaBroilerPOS/
+│
+├── app/
+│   ├── src/main/
+│   │   ├── java/com/mabroilerpos/
+│   │   │   ├── MainActivity.java
+│   │   │   ├── DBHelper.java
+│   │   │   ├── AddSaleActivity.java
+│   │   │   ├── PrintHelper.java
+│   │   │
+│   │   ├── res/layout/
+│   │   │   ├── activity_main.xml
+│   │   │   ├── add_sale.xml
+│   │
+│   │   ├── AndroidManifest.xml
+│
+├── build.gradle
+├── settings.gradle
